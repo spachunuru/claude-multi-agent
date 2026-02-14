@@ -1,0 +1,9 @@
+# Rename this file to .gitignore
+.env
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+.claude/settings.local.json
+eval/results/
